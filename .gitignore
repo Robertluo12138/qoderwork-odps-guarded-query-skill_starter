@@ -1,0 +1,28 @@
+# 本地环境配置和临时工作目录，不建议提交
+config/local.env
+artifacts/
+dist/*.zip
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*~
+
+# private_knowledge 下的真实内容默认不提交
+private_knowledge/**/*.private.md
+
+# 输出结果与运行痕迹不提交
+outputs/audit/*
+outputs/logs/*
+outputs/result/*
+outputs/session_table_cards/*
+outputs/sql/*
+
+# 保留占位文件
+!outputs/audit/.gitkeep
+!outputs/logs/.gitkeep
+!outputs/result/.gitkeep
+!outputs/session_table_cards/.gitkeep
+!outputs/sql/.gitkeep
